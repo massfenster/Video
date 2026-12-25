@@ -7,7 +7,10 @@
     "render:tr": "remotion render FensterAd-tr out/fenster-ad-tr.mp4 --gl=swangle",
     "still": "remotion still FensterAd-de out/still.png --gl=swangle",
     "sfx": "python3 scripts/sfx.py",
-    "voice": "node scripts/voice.mjs"
+    "voice": "node scripts/voice.mjs",
+    "render:loft": "remotion render LoftAd-de out/loft-ad-de.mp4",
+    "render:loft:tr": "remotion render LoftAd-tr out/loft-ad-tr.mp4",
+    "loft:audio": "python3 scripts/loft_sfx.py && python3 scripts/loft_voice.py de"
   },
   "repository": {
     "type": "git",
