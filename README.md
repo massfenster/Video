@@ -61,7 +61,7 @@ Loft (kapı ve katlanır kapı), Norm Slide, Norm Pivot, Presto / Presto XS ve k
 
 - Bileşen ve tüm metinler (DE/TR): `src/LoftAd.tsx` → `LOFT_TEXT`, sahne zamanları `LT`
 - Görseller: `public/loft/` (katalogdan `scripts/loft_assets.py` ile çıkarılır)
-- Müzik: `scripts/loft_sfx.py`, Almanca seslendirme: `scripts/loft_voice.py` (Piper/Thorsten)
+- Müzik (120 BPM lounge): `scripts/loft_sfx.py`, Almanca seslendirme: `scripts/loft_voice.py` (Piper/Thorsten)
 - Çıktılar: `exports/massfenster-loft-ad-de.mp4` (Almanca seslendirmeli), `exports/massfenster-loft-ad-tr.mp4` (Türkçe yazılı, müzikli)
 
 ```bash
