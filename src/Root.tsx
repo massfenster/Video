@@ -6,6 +6,7 @@ import {SiteHero} from './SiteHero';
 import {FacebookCover, HIGHLIGHTS, HighlightCover, ProfilBild} from './Profil';
 import {DURATION_S, FPS, HEIGHT, WIDTH} from './config';
 import {FensterAd, FensterAdProps} from './FensterAd';
+import {LOFT_DURATION_S, LoftAd, LoftAdProps} from './LoftAd';
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -15,6 +16,19 @@ export const RemotionRoot: React.FC = () => (
         id={`FensterAd-${lang}`}
         component={FensterAd}
         durationInFrames={DURATION_S * FPS}
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+        defaultProps={{lang, voice: lang === 'de'}}
+      />
+    ))}
+    {/* Loft-Stahltüren (Katalogbilder), 9:16 */}
+    {(['de', 'tr'] as const).map((lang) => (
+      <Composition<any, LoftAdProps>
+        key={`loft-${lang}`}
+        id={`LoftAd-${lang}`}
+        component={LoftAd}
+        durationInFrames={LOFT_DURATION_S * FPS}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}

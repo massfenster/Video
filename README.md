@@ -53,3 +53,19 @@ Bulut ortamında Chrome indirilemiyorsa `--browser-executable=/opt/pw-browsers/c
 - **Rakamlar / örnek hesap:** `src/config.ts` → `CALC` (dipnotta şeffaf şekilde gösteriliyor)
 - **Zamanlama:** `src/config.ts` → `T` (değişirse `scripts/sfx.py` içindeki `T` de güncellenmeli)
 - **3D ev, kamera, partiküller:** `src/scene/House.tsx`
+
+## Video 2: Loft çelik kapılar (katalog görselleriyle)
+
+"Katalog Stahl DE" kataloğunun 21–37. sayfalarındaki fotoğraflardan hazırlanan 46 saniyelik 9:16 satış videosu:
+Loft (kapı ve katlanır kapı), Norm Slide, Norm Pivot, Presto / Presto XS ve kapı kolları. Teknik bilgilerin tamamı katalogdan alınmıştır.
+
+- Bileşen ve tüm metinler (DE/TR): `src/LoftAd.tsx` → `LOFT_TEXT`, sahne zamanları `LT`
+- Görseller: `public/loft/` (katalogdan `scripts/loft_assets.py` ile çıkarılır)
+- Müzik (120 BPM lounge): `scripts/loft_sfx.py`, Almanca seslendirme: `scripts/loft_voice.py` (Piper/Thorsten)
+- Çıktılar: `exports/massfenster-loft-ad-de.mp4` (Almanca seslendirmeli), `exports/massfenster-loft-ad-tr.mp4` (Türkçe yazılı, müzikli)
+
+```bash
+npm run loft:audio
+npm run render:loft
+npm run render:loft:tr
+```

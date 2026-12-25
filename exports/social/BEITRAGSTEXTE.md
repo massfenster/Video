@@ -73,3 +73,25 @@ Insektenschutz nach Maß für Fenster und Türen – passgenau gefertigt, mit ko
 
 #insektenschutz #fliegengitter #insektenschutzgitter #fenster #nachmaß #köln #nrw #massfensternrw
 ```
+
+## Loft-Video: massfenster-loft-ad-de.mp4 (Metricool: 27.12.2026, 17:00, Instagram Reel + TikTok)
+
+```
+Mehr Licht. Mehr Raum. Mehr Loft. 🖤
+
+Stahl-Loft-Türen nach Maß, für Wohnung und Büro:
+
+▪️ Loft: ultradünne Profile ab 20 mm, als Tür, Doppeltür oder feste Glaswand
+▪️ Loft Falttür: bis zu 6 Flügel auf einer Schiene
+▪️ Norm Slide: Schiebetür mit sanftem Schließen, Montage an Wand oder Decke
+▪️ Norm Pivot: Pendeltür bis 2000 × 2600 mm
+▪️ Presto & Presto XS: feuerverzinkter, pulverbeschichteter Stahl
+
+Sprossen, Griff und RAL-Farbe wählst du selbst.
+
+Kostenloses Aufmaß & Angebot in ganz NRW:
+📞 +49 179 4755318
+✉️ info@massfensternrw.de
+
+#lofttür #stahltür #glastrennwand #nachmaß #massfensternrw
+```
